@@ -17,6 +17,7 @@ dist-ssr
 # Local environment files
 *.local
 .env       
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -28,5 +29,8 @@ dist-ssr
 *.sln
 *.sw?
 
-#Windows 
+
+.history/
+
+# Windows 
 Thumbs.db
