@@ -34,10 +34,10 @@ Real-time updates and responsive UI
 Follow these steps to run the project locally 👇
 
 # Step 1: Clone the repository
-git clone <YOUR_GIT_URL>
+git clone https://github.com/ansh0965/Personaltask-manager-.git
 
 # Step 2: Navigate into the project directory
-cd <YOUR_PROJECT_NAME>
+cd Personaltask-manager-
 
 # Step 3: Install dependencies
 npm install
