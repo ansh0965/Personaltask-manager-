@@ -1,39 +1,38 @@
+TaskFlow — Stay Organized and Productive
 
+TaskFlow is a simple and elegant task management web app that helps you stay organized and productive.
+Create, track, and manage your daily tasks easily — built using React, TypeScript, and Supabase.
 
-#  TaskFlow — Stay Organized and Productive
+📌 Project Info
 
-TaskFlow is a simple and elegant **task management web app** that helps you stay organized and productive.
-Create, track, and manage your daily tasks easily — built using **React**, **TypeScript**, and **Supabase**.
+Live URL: https://personaltask-manager.vercel.app
 
----
+Tech Stack:
 
-##  Project Info
+Vite — Fast build tool for modern frontend development
 
-**Live URL:** [https://your-deployment-url.com](https://your-deployment-url.com)
-**Tech Stack:**
+React + TypeScript — Component-driven and type-safe UI
 
-*  **Vite** — Fast build tool for modern frontend development
-*  **React + TypeScript** — Component-driven and type-safe UI
-*  **Tailwind CSS + shadcn/ui** — Clean, modern styling and UI components
-*  **Supabase** — Backend, authentication, and database
+Tailwind CSS + shadcn/ui — Clean, modern styling and UI components
 
----
+Supabase — Backend, authentication, and database
 
-## 💻 Features
+💻 Features
 
- Create, edit, and delete tasks
- Mark tasks as *pending*, *in progress*, or *done*
- User authentication (sign up & login)
-Each user’s data is private (Row Level Security enabled in Supabase)
- Real-time updates and responsive UI
+Create, edit, and delete tasks
 
----
+Mark tasks as pending, in progress, or done
 
-## ⚙️ Getting Started
+User authentication (sign up & login)
+
+Private per-user data (Row Level Security enabled in Supabase)
+
+Real-time updates and responsive UI
+
+⚙️ Getting Started
 
 Follow these steps to run the project locally 👇
 
-```bash
 # Step 1: Clone the repository
 git clone <YOUR_GIT_URL>
 
@@ -45,79 +44,62 @@ npm install
 
 # Step 4: Start the development server
 npm run dev
-```
 
-Your app will be live at [http://localhost:5173](http://localhost:5173).
 
----
+Your app will be live at:
+👉 http://localhost:5173
 
-##  Environment Setup
+🔧 Environment Setup
 
-Before running the project, create a `.env` file in the root directory and add your **Supabase credentials**:
+Before running the project, create a .env file in the root directory and add your Supabase credentials:
 
-```bash
 VITE_SUPABASE_URL=<your_supabase_project_url>
 VITE_SUPABASE_ANON_KEY=<your_supabase_anon_key>
-```
 
----
+🗄️ Database Schema
 
-## 🗄️ Database Schema
+The tasks table structure in Supabase:
 
-Here’s the structure of the `tasks` table used in Supabase:
+Column Name	Type	Description
+id	uuid	Primary key
+user_id	uuid	References auth.users(id)
+title	text	Task title
+description	text	Task details
+due_date	date	Task due date
+status	text	Task status (pending, done, etc.)
+created_at	timestamp	Auto-generated on task creation
+🔐 Authentication
 
-| Column Name | Type      | Description                           |
-| ----------- | --------- | ------------------------------------- |
-| id          | uuid      | Primary key                           |
-| user_id     | uuid      | References `auth.users(id)`           |
-| title       | text      | Task title                            |
-| description | text      | Task details                          |
-| due_date    | date      | Task due date                         |
-| status      | text      | Task status (`pending`, `done`, etc.) |
-| created_at  | timestamp | Auto-generated on task creation       |
+Authentication is handled using Supabase Auth.
+New users can sign up and instantly log in (email confirmation disabled for development).
 
----
-
-##  Authentication
-
-User authentication is handled via **Supabase Auth**.
-New users can sign up and immediately log in (email confirmation disabled for dev).
-
----
-
-## 📦 Deployment
+📦 Deployment
 
 You can deploy this project easily using:
 
-* **Vercel**
-* **Netlify**
-* **Render**
-* or any hosting platform that supports static sites.
+Vercel (recommended)
 
-Make sure to add your Supabase environment variables to the host before deploying.
+Netlify
 
----
+Render
 
-##  Author
+Any static hosting platform
 
-**Anshuman Pandey**
+Make sure to add the required Supabase environment variables on your hosting platform.
+
+👨‍💻 Author
+
+Anshuman Pandey
 B.Tech CSE Student | AKGEC Ghaziabad
 Passionate about full-stack development and building efficient digital solutions.
 
-Email: [pandeyanshu9616680965@gmail.com](mailto:pandeyanshu9616680965@gmail.com)
+📧 Email: anshpandeyy9140@gmail.com
 
----
-
-##  Contributing
+🤝 Contributing
 
 Want to contribute?
-Feel free to fork this repo, make your improvements, and submit a pull request!
+Fork the repo, make your improvements, and submit a pull request!
 
----
+📄 License
 
-##  License
-
-This project is open-source and available under the **MIT License**.
-
----
-
+This project is open-source and available under the MIT License.
